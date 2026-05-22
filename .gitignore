@@ -1,0 +1,9 @@
+config.py
+*.session
+*.session-journal
+data.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
